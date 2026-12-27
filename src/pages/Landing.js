@@ -203,7 +203,7 @@ export default function Landing({ goToLogin }) {
 
           <div className="eyebrow">
             <span className="status-dot"></span>
-            TECHNOLOGY · INNOVATION · LEARNING
+            Empowering learning through technology and innovation.
           </div>
 
           <h1>
