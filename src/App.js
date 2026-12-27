@@ -114,7 +114,7 @@ function App() {
 }
 
 export default App;
-**/
+
 
 import { useState } from "react";
 
@@ -178,4 +178,75 @@ function App() {
   );
 }
 
+export default App;**/
+
+import { useState } from "react";
+
+import Landing from "./pages/Landing";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
+import Dashboard from "./pages/Dashboard";
+
+import Projects from "./pages/projects/Projects";
+import ProjectDetails from "./pages/projects/ProjectDetails";
+
+function App() {
+  const storedToken = localStorage.getItem("token");
+
+  const [token, setToken] = useState(storedToken || null);
+  const [page, setPage] = useState("landing");
+  const [selectedProjectId, setSelectedProjectId] = useState(null);
+
+  if (token) {
+    return <Dashboard token={token} />;
+  }
+
+  if (page === "projects") {
+    return (
+      <Projects
+        goToLanding={() => setPage("landing")}
+        onOpenProject={(projectId) => {
+          setSelectedProjectId(projectId);
+          setPage("project-details");
+        }}
+      />
+    );
+  }
+
+  if (page === "project-details") {
+    return (
+      <ProjectDetails
+        projectId={selectedProjectId}
+        goToProjects={() => setPage("projects")}
+      />
+    );
+  }
+
+  if (page === "register") {
+    return (
+      <Register
+        goToLogin={() => setPage("login")}
+      />
+    );
+  }
+
+  if (page === "login") {
+    return (
+      <Login
+        setToken={setToken}
+        goToRegister={() => setPage("register")}
+        goToLanding={() => setPage("landing")}
+      />
+    );
+  }
+
+  return (
+    <Landing
+      goToLogin={() => setPage("login")}
+      goToProjects={() => setPage("projects")}
+    />
+  );
+}
+
 export default App;
+

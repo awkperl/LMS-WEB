@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import projects from "../../data/projects";
 import "../../styles/Projects.css";
 
-function Projects({ goToLanding }) {
+function Projects({ goToLanding, onOpenProject }) {
   const [activeCategory, setActiveCategory] = useState("All");
 
   const categories = [
@@ -121,10 +121,14 @@ function Projects({ goToLanding }) {
                   ))}
                 </div>
 
-                <div className="project-card-footer">
-                  <span>Explore project</span>
-                  <span aria-hidden="true">↗</span>
-                </div>
+                <button
+  className="project-card-footer"
+  onClick={() => onOpenProject(project.id)}
+  type="button"
+>
+  <span>Explore project</span>
+  <span aria-hidden="true">↗</span>
+</button>
               </div>
             </article>
           ))}

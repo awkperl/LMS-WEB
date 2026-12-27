@@ -204,6 +204,14 @@
   border-top: 1px solid #eeeeee;
   font-size: 12px;
   font-weight: 600;
+  width: 100%;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+  background: white;
+  cursor: pointer;
+  text-align: left;
+  color: #171717;
 }
 
 .project-card-footer span:last-child {
