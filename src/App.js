@@ -14,7 +14,7 @@ function App() {
   );
 }
 
-export default App;**/
+export default App;
 import { useState } from "react";
 
 import Login from "./pages/Login";
@@ -54,6 +54,116 @@ const [token, setToken] = useState(
       goToRegister={() =>
         setPage("register")
       }
+    />
+  );
+}
+
+export default App;
+
+
+import { useState } from "react";
+
+import Landing from "./pages/Landing";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
+import Dashboard from "./pages/Dashboard";
+
+function App() {
+
+  // RESTORE EXISTING SESSION
+  const storedToken = localStorage.getItem("token");
+
+  const [token, setToken] = useState(
+    storedToken || null
+  );
+
+  // DEFAULT PUBLIC LANDING PAGE
+  const [page, setPage] = useState("landing");
+
+  // AUTHENTICATED USERS
+  if (token) {
+    return <Dashboard token={token} />;
+  }
+
+  // PUBLIC LANDING PAGE
+  if (page === "landing") {
+    return (
+      <Landing
+        goToLogin={() => setPage("login")}
+      />
+    );
+  }
+
+  // REGISTRATION PAGE
+  if (page === "register") {
+    return (
+      <Register
+        goToLogin={() => setPage("login")}
+      />
+    );
+  }
+
+  // EXISTING LOGIN PAGE
+  return (
+    <Login
+      setToken={setToken}
+      goToRegister={() => setPage("register")}
+      goToLanding={() => setPage("landing")}
+    />
+  );
+}
+
+export default App;
+**/
+
+import { useState } from "react";
+
+import Landing from "./pages/Landing";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
+import Dashboard from "./pages/Dashboard";
+
+function App() {
+
+  // RESTORE EXISTING AUTHENTICATED SESSION
+  const storedToken = localStorage.getItem("token");
+
+  const [token, setToken] = useState(
+    storedToken || null
+  );
+
+  // PUBLIC NAVIGATION
+  const [page, setPage] = useState("landing");
+
+  // AUTHENTICATED DASHBOARD
+  if (token) {
+    return <Dashboard token={token} />;
+  }
+
+  // PUBLIC WEBSITE
+  if (page === "landing") {
+    return (
+      <Landing
+        goToLogin={() => setPage("login")}
+      />
+    );
+  }
+
+  // REGISTRATION
+  if (page === "register") {
+    return (
+      <Register
+        goToLogin={() => setPage("login")}
+      />
+    );
+  }
+
+  // EXISTING LOGIN
+  return (
+    <Login
+      setToken={setToken}
+      goToRegister={() => setPage("register")}
+      goToLanding={() => setPage("landing")}
     />
   );
 }

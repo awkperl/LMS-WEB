@@ -34,7 +34,8 @@ import { api } from "../services/api";
 
 export default function Login({
   setToken,
-  goToRegister
+  goToRegister,
+  goToLanding
 }) {
 
   const [form, setForm] = useState({
@@ -314,6 +315,18 @@ export default function Login({
             </span>
 
           </p>
+          <p
+  onClick={goToLanding}
+  style={{
+    textAlign: "center",
+    color: "#6b7280",
+    cursor: "pointer",
+    marginTop: 15,
+    fontSize: 14
+  }}
+>
+  ← Back to ONET LMS
+</p>
 
         </div>
 
