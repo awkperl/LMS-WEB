@@ -582,16 +582,11 @@ export default function Landing({ goToLogin }) {
           </p>
 
           <a
-            href="mailto:contact@onet.example"
+            href="mailto:infinixhp9548@gmail.com"
             className="button-white"
           >
             Start a Conversation ↗
           </a>
-
-          <span className="contact-note">
-            Replace the example contact address with your
-            official ONET contact email before publishing.
-          </span>
 
         </div>
 
@@ -608,9 +603,6 @@ export default function Landing({ goToLogin }) {
               <span>ONET<span className="brand-dot">.</span></span>
             </a>
 
-            <p>
-              Technology. Innovation. Learning.
-            </p>
           </div>
 
           <div className="footer-links">
@@ -637,7 +629,7 @@ export default function Landing({ goToLogin }) {
 
           <div className="footer-bottom">
             <span>© {new Date().getFullYear()} ONET. All rights reserved.</span>
-            <span>Designed with purpose. Engineered with precision.</span>
+            <span>Developed by Geoffrey Nyakeri +254725 457 108.</span>
           </div>
 
         </div>
