@@ -122,6 +122,7 @@ import Landing from "./pages/Landing";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Dashboard from "./pages/Dashboard";
+import Projects from "./pages/Projects";
 
 function App() {
 
@@ -134,6 +135,7 @@ function App() {
 
   // PUBLIC NAVIGATION
   const [page, setPage] = useState("landing");
+  
 
   // AUTHENTICATED DASHBOARD
   if (token) {
@@ -145,6 +147,7 @@ function App() {
     return (
       <Landing
         goToLogin={() => setPage("login")}
+        goToProjects={() => setPage("projects")}
       />
     );
   }
@@ -157,6 +160,13 @@ function App() {
       />
     );
   }
+  if (page === "projects") {
+  return (
+    <Projects
+      goToLanding={() => setPage("landing")}
+    />
+  );
+}
 
   // EXISTING LOGIN
   return (
