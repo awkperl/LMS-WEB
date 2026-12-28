@@ -189,6 +189,7 @@ import Dashboard from "./pages/Dashboard";
 
 import Projects from "./pages/projects/Projects";
 import ProjectDetails from "./pages/projects/ProjectDetails";
+import Employment from "./pages/work/Employment";
 
 function App() {
   const storedToken = localStorage.getItem("token");
@@ -239,11 +240,19 @@ function App() {
       />
     );
   }
+  if (page === "employment") {
+  return (
+    <Employment
+      goToLanding={() => setPage("landing")}
+    />
+  );
+}
 
   return (
     <Landing
       goToLogin={() => setPage("login")}
       goToProjects={() => setPage("projects")}
+      goToWork={() => setPage("employment")}
     />
   );
 }

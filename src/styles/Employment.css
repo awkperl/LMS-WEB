@@ -1,0 +1,278 @@
+
+.employment-page {
+  min-height: 100vh;
+  background: #fff;
+  color: #171717;
+  font-family: inherit;
+}
+
+.employment-nav {
+  min-height: 76px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+}
+
+.employment-brand,
+.employment-back {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.employment-brand {
+  font-size: 27px;
+  font-weight: 800;
+  color: #171717;
+}
+
+.employment-brand span {
+  color: #2563eb;
+}
+
+.employment-back {
+  color: #555;
+  font-size: 14px;
+}
+
+.employment-hero {
+  padding: 95px 8%;
+  background: #f8f9fb;
+}
+
+.employment-eyebrow {
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.employment-hero h1 {
+  margin: 22px 0;
+  font-size: clamp(38px, 6vw, 66px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+}
+
+.employment-hero h1 span {
+  color: #777;
+}
+
+.employment-hero p {
+  max-width: 620px;
+  color: #666;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.employment-content {
+  padding: 80px 8%;
+}
+
+.employment-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 45px;
+}
+
+.employment-heading h2 {
+  font-size: 36px;
+  margin: 12px 0 0;
+}
+
+.employment-count {
+  color: #777;
+  font-size: 13px;
+}
+
+.employment-empty {
+  max-width: 650px;
+  padding: 55px 35px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.employment-empty-icon {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 22px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f0f3fa;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.employment-empty h3 {
+  font-size: 22px;
+}
+
+.employment-empty p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.employment-timeline {
+  max-width: 850px;
+  margin: 0 auto;
+  border-left: 2px solid #e5e7eb;
+  padding-left: 35px;
+}
+
+.employment-card {
+  position: relative;
+  padding: 30px;
+  margin-bottom: 30px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+}
+
+.employment-marker {
+  position: absolute;
+  left: -44px;
+  top: 36px;
+  width: 16px;
+  height: 16px;
+  background: #2563eb;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #2563eb;
+}
+
+.employment-card-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.employment-period {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.employment-card h3 {
+  font-size: 24px;
+  margin: 12px 0 5px;
+}
+
+.employment-card h4 {
+  margin: 0;
+  color: #555;
+  font-size: 16px;
+}
+
+.employment-type {
+  align-self: flex-start;
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #f3f4f6;
+  color: #555;
+  font-size: 11px;
+}
+
+.employment-location {
+  color: #888;
+  font-size: 12px;
+  margin-top: 16px;
+}
+
+.employment-description {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-top: 22px;
+}
+
+.employment-card h5 {
+  font-size: 14px;
+  margin-top: 25px;
+}
+
+.employment-card ul {
+  padding-left: 20px;
+  color: #666;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.employment-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.employment-technologies span {
+  padding: 7px 10px;
+  background: #f3f4f6;
+  border-radius: 5px;
+  font-size: 11px;
+  color: #555;
+}
+
+.employment-card a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.employment-footer {
+  padding: 28px 8%;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #eee;
+  color: #777;
+  font-size: 12px;
+}
+
+@media (max-width: 650px) {
+  .employment-nav {
+    padding: 0 5%;
+  }
+
+  .employment-hero {
+    padding: 70px 5%;
+  }
+
+  .employment-content {
+    padding: 55px 5%;
+  }
+
+  .employment-heading {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .employment-timeline {
+    padding-left: 23px;
+  }
+
+  .employment-marker {
+    left: -32px;
+  }
+
+  .employment-card {
+    padding: 22px;
+  }
+
+  .employment-card-header {
+    flex-direction: column;
+  }
+
+  .employment-footer {
+    padding: 25px 5%;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
