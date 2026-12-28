@@ -115,7 +115,10 @@ const capabilities = [
   "Interactive Experiences"
 ];
 
-export default function Landing({ goToLogin, goToProjects, goToWork }) {
+export default function Landing({  goToLogin,
+  goToProjects,
+  goToWork,
+  goToAcademy }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const closeMenu = () => setMenuOpen(false);
@@ -159,10 +162,9 @@ export default function Landing({ goToLogin, goToProjects, goToWork }) {
            <button onClick={goToWork}>
   Work
 </button>
-
-            <button onClick={() => navigateTo("academy")}>
-              Academy
-            </button>
+<button onClick={goToAcademy}>
+  Academy
+</button>
 
             <button onClick={() => navigateTo("about")}>
               About
