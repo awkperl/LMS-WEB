@@ -1,7 +1,7 @@
 
 /* =========================================
    ONET PUBLIC WEBSITE
-   Design system and global styles
+   Isolated landing-page design system
 ========================================= */
 
 .onet-site {
@@ -19,9 +19,12 @@
   width: 100%;
   min-height: 100vh;
   overflow: hidden;
+  box-sizing: border-box;
 }
 
-.onet-site * {
+.onet-site *,
+.onet-site *::before,
+.onet-site *::after {
   box-sizing: border-box;
 }
 
@@ -34,7 +37,7 @@
   cursor: pointer;
 }
 
-.section-container {
+.onet-site .section-container {
   width: min(1160px, calc(100% - 64px));
   margin: 0 auto;
 }
@@ -43,16 +46,16 @@
    NAVIGATION
 ========================================= */
 
-.onet-header {
+.onet-site .onet-header {
   height: 82px;
-  background: rgba(255, 255, 255, 0.97);
+  background: rgba(255,255,255,0.97);
   border-bottom: 1px solid var(--onet-border);
   position: sticky;
   top: 0;
   z-index: 100;
 }
 
-.onet-nav {
+.onet-site .onet-nav {
   width: min(1160px, calc(100% - 64px));
   height: 100%;
   margin: auto;
@@ -61,7 +64,7 @@
   justify-content: space-between;
 }
 
-.onet-brand {
+.onet-site .onet-brand {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -72,7 +75,7 @@
   letter-spacing: -1px;
 }
 
-.brand-symbol {
+.onet-site .brand-symbol {
   width: 35px;
   height: 35px;
   background: var(--onet-black);
@@ -83,18 +86,18 @@
   font-size: 19px;
 }
 
-.brand-dot {
+.onet-site .brand-dot {
   color: var(--onet-blue);
 }
 
-.onet-nav-links {
+.onet-site .onet-nav-links {
   display: flex;
   align-items: center;
   gap: 28px;
 }
 
-.onet-nav-links button,
-.footer-links button {
+.onet-site .onet-nav-links button,
+.onet-site .footer-links button {
   background: none;
   border: none;
   color: #343434;
@@ -102,12 +105,12 @@
   transition: color 0.2s;
 }
 
-.onet-nav-links button:hover,
-.footer-links button:hover {
+.onet-site .onet-nav-links button:hover,
+.onet-site .footer-links button:hover {
   color: var(--onet-blue);
 }
 
-.onet-signin {
+.onet-site .onet-signin {
   background: var(--onet-black);
   color: white;
   border: none;
@@ -118,18 +121,18 @@
   transition: 0.2s;
 }
 
-.onet-signin:hover,
-.button-dark:hover {
+.onet-site .onet-signin:hover,
+.onet-site .button-dark:hover {
   background: var(--onet-blue);
   transform: translateY(-2px);
 }
 
-.onet-signin span {
+.onet-site .onet-signin span {
   margin-left: 7px;
 }
 
-.mobile-menu-button,
-.mobile-signin {
+.onet-site .mobile-menu-button,
+.onet-site .mobile-signin {
   display: none;
 }
 
@@ -137,7 +140,7 @@
    HERO
 ========================================= */
 
-.onet-hero {
+.onet-site .onet-hero {
   min-height: 650px;
   position: relative;
   display: flex;
@@ -146,25 +149,19 @@
   border-bottom: 1px solid var(--onet-border);
 }
 
-.hero-grid {
+.onet-site .hero-grid {
   position: absolute;
   inset: 0;
   opacity: 0.55;
   pointer-events: none;
-
   background-image:
     linear-gradient(#eceef1 1px, transparent 1px),
     linear-gradient(90deg, #eceef1 1px, transparent 1px);
-
   background-size: 72px 72px;
-  mask-image: linear-gradient(
-    to right,
-    black,
-    transparent 85%
-  );
+  mask-image: linear-gradient(to right, black, transparent 85%);
 }
 
-.hero-content {
+.onet-site .hero-content {
   width: min(1160px, calc(100% - 64px));
   margin: auto;
   padding: 100px 0 75px;
@@ -172,29 +169,29 @@
   z-index: 1;
 }
 
-.eyebrow,
-.section-label {
+.onet-site .eyebrow,
+.onet-site .section-label {
   color: var(--onet-blue);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 2px;
 }
 
-.eyebrow {
+.onet-site .eyebrow {
   display: flex;
   align-items: center;
   gap: 10px;
   margin-bottom: 30px;
 }
 
-.status-dot {
+.onet-site .status-dot {
   width: 8px;
   height: 8px;
   background: #16a34a;
   border-radius: 50%;
 }
 
-.hero-content h1 {
+.onet-site .hero-content h1 {
   font-size: clamp(48px, 7vw, 86px);
   line-height: 1.06;
   letter-spacing: -5px;
@@ -203,11 +200,11 @@
   margin: 0;
 }
 
-.hero-content h1 span {
+.onet-site .hero-content h1 span {
   color: #777b84;
 }
 
-.hero-description {
+.onet-site .hero-description {
   max-width: 600px;
   color: var(--onet-muted);
   line-height: 1.8;
@@ -215,16 +212,16 @@
   margin: 28px 0 32px;
 }
 
-.hero-actions {
+.onet-site .hero-actions {
   display: flex;
   align-items: center;
   gap: 14px;
   flex-wrap: wrap;
 }
 
-.button-dark,
-.button-light,
-.button-white {
+.onet-site .button-dark,
+.onet-site .button-light,
+.onet-site .button-white {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -237,23 +234,23 @@
   transition: 0.2s;
 }
 
-.button-dark {
+.onet-site .button-dark {
   background: var(--onet-black);
   color: white;
   border: none;
 }
 
-.button-light {
+.onet-site .button-light {
   background: white;
   color: var(--onet-black);
   border: 1px solid #dcdde0;
 }
 
-.button-light:hover {
+.onet-site .button-light:hover {
   border-color: var(--onet-black);
 }
 
-.hero-bottom {
+.onet-site .hero-bottom {
   display: flex;
   justify-content: space-between;
   margin-top: 110px;
@@ -267,20 +264,20 @@
    CAPABILITIES
 ========================================= */
 
-.capabilities-strip {
+.onet-site .capabilities-strip {
   border-bottom: 1px solid var(--onet-border);
   padding: 25px 0;
   background: #fafafa;
 }
 
-.capabilities-content {
+.onet-site .capabilities-content {
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 18px;
 }
 
-.capabilities-content span {
+.onet-site .capabilities-content span {
   font-size: 10px;
   letter-spacing: 1px;
   font-weight: 700;
@@ -291,14 +288,14 @@
    GENERAL SECTIONS
 ========================================= */
 
-.onet-section,
-.projects-section,
-.experience-section,
-.academy-section {
+.onet-site .onet-section,
+.onet-site .projects-section,
+.onet-site .experience-section,
+.onet-site .academy-section {
   padding: 115px 0;
 }
 
-.section-heading {
+.onet-site .section-heading {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
@@ -306,8 +303,8 @@
   margin-bottom: 55px;
 }
 
-.section-heading h2,
-.about-content h2 {
+.onet-site .section-heading h2,
+.onet-site .about-content h2 {
   font-size: clamp(38px, 5vw, 58px);
   line-height: 1.12;
   letter-spacing: -2.5px;
@@ -315,7 +312,7 @@
   margin: 20px 0 0;
 }
 
-.section-heading > p {
+.onet-site .section-heading > p {
   max-width: 420px;
   font-size: 15px;
   color: var(--onet-muted);
@@ -327,14 +324,14 @@
    SOLUTIONS
 ========================================= */
 
-.solutions-grid {
+.onet-site .solutions-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   border-top: 1px solid var(--onet-border);
   border-left: 1px solid var(--onet-border);
 }
 
-.solution-card {
+.onet-site .solution-card {
   padding: 32px;
   min-height: 285px;
   border-right: 1px solid var(--onet-border);
@@ -342,65 +339,52 @@
   transition: background 0.25s;
 }
 
-.solution-card:hover {
+.onet-site .solution-card:hover {
   background: #f8faff;
 }
 
-.solution-top {
+.onet-site .solution-top {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 38px;
 }
 
-.solution-icon {
+.onet-site .solution-icon {
   font-size: 28px;
   color: var(--onet-blue);
 }
 
-.solution-number {
+.onet-site .solution-number {
   color: #a0a3aa;
   font-size: 12px;
 }
 
-.solution-card h3 {
+.onet-site .solution-card h3 {
   font-size: 19px;
   letter-spacing: -0.5px;
   margin: 0 0 14px;
 }
 
-.solution-card p {
+.onet-site .solution-card p {
   font-size: 13px;
   color: var(--onet-muted);
   line-height: 1.8;
   margin: 0 0 20px;
 }
-/**
-.solution-tags,
-.project-technologies {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-}
 
-.solution-tags span,
-.project-technologies span {
-  background: #f1f3f6;
-  color: #60646d;
-  border-radius: 20px;
-  padding: 6px 10px;
-  font-size: 10px;
-}**/
-.solution-tags,
-.project-technologies {
+/* Small technology labels */
+
+.onet-site .solution-tags,
+.onet-site .project-technologies {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
   gap: 7px;
 }
 
-.solution-tags span,
-.project-technologies span {
+.onet-site .solution-tags span,
+.onet-site .project-technologies span {
   display: inline-flex;
   flex: 0 0 auto;
   width: fit-content;
@@ -413,32 +397,32 @@
 }
 
 /* =========================================
-   PROJECTS
+   LANDING PAGE PROJECTS
 ========================================= */
 
-.projects-section {
+.onet-site .projects-section {
   background: #f7f8fa;
 }
 
-.projects-grid {
+.onet-site .projects-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 25px;
 }
 
-.project-card {
+.onet-site .project-card {
   background: white;
   border: 1px solid var(--onet-border);
   overflow: hidden;
   transition: transform 0.25s, box-shadow 0.25s;
 }
 
-.project-card:hover {
+.onet-site .project-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.06);
 }
 
-.project-visual {
+.onet-site .project-visual {
   min-height: 220px;
   background:
     radial-gradient(circle at 80% 15%, #344d78 0, transparent 35%),
@@ -447,46 +431,66 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow: hidden;
   color: white;
 }
 
-.project-card:nth-child(2n) .project-visual {
+.onet-site .project-card:nth-child(2n) .project-visual {
   background:
     radial-gradient(circle at 80% 15%, #416b68 0, transparent 35%),
     linear-gradient(135deg, #182d2d, #263e3d);
 }
 
-.project-visual-number {
+/* Prevent inherited styles from creating a white panel */
+
+.onet-site .project-visual > span {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.onet-site .project-visual-number {
   position: absolute;
   left: 22px;
   top: 20px;
   font-size: 12px;
   color: #aeb8c8;
+  padding: 0;
 }
 
-.project-visual-name {
+.onet-site .project-visual-name {
+  position: relative;
+  display: inline-block;
   font-size: clamp(25px, 4vw, 38px);
   font-weight: 700;
   letter-spacing: -1.5px;
   text-align: center;
+  color: white;
   padding: 15px;
+  border: none;
+  border-radius: 0;
 }
 
-.project-status {
+.onet-site .project-status {
   position: absolute;
   right: 18px;
   bottom: 17px;
+  left: auto;
+  top: auto;
+  width: auto;
+  height: auto;
   border: 1px solid rgba(255,255,255,0.3);
   padding: 6px 12px;
   border-radius: 20px;
   font-size: 10px;
+  color: white;
+  background: transparent;
 }
 
-.project-information {
+.onet-site .project-information {
   padding: 27px;
 }
 
-.project-category {
+.onet-site .project-category {
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1px;
@@ -494,24 +498,24 @@
   text-transform: uppercase;
 }
 
-.project-information h3 {
+.onet-site .project-information h3 {
   font-size: 23px;
   margin: 12px 0;
   letter-spacing: -0.7px;
 }
 
-.project-information p {
+.onet-site .project-information p {
   color: var(--onet-muted);
   font-size: 13px;
   line-height: 1.8;
   min-height: 68px;
 }
 
-.project-technologies {
+.onet-site .project-information .project-technologies {
   margin: 20px 0;
 }
 
-.project-link {
+.onet-site .project-link {
   display: inline-block;
   margin-top: 5px;
   color: var(--onet-black);
@@ -520,11 +524,11 @@
   text-decoration: none;
 }
 
-.project-link:hover {
+.onet-site .project-link:hover {
   color: var(--onet-blue);
 }
 
-.project-coming {
+.onet-site .project-coming {
   color: #92959c;
   font-weight: 500;
 }
@@ -533,11 +537,11 @@
    EMPLOYMENT
 ========================================= */
 
-.experience-section {
+.onet-site .experience-section {
   background: white;
 }
 
-.experience-placeholder {
+.onet-site .experience-placeholder {
   margin-top: 50px;
   padding: 35px;
   border: 1px solid var(--onet-border);
@@ -546,7 +550,7 @@
   gap: 25px;
 }
 
-.experience-icon {
+.onet-site .experience-icon {
   width: 55px;
   height: 55px;
   display: grid;
@@ -558,12 +562,12 @@
   flex-shrink: 0;
 }
 
-.experience-placeholder h3 {
+.onet-site .experience-placeholder h3 {
   margin: 0 0 10px;
   font-size: 20px;
 }
 
-.experience-placeholder p {
+.onet-site .experience-placeholder p {
   color: var(--onet-muted);
   line-height: 1.7;
   font-size: 14px;
@@ -571,13 +575,13 @@
   margin: 0;
 }
 
-.experience-arrow {
+.onet-site .experience-arrow {
   margin-left: auto;
   font-size: 25px;
   color: var(--onet-blue);
 }
 
-.experience-note {
+.onet-site .experience-note {
   color: #92959c;
   font-size: 12px;
   margin-top: 20px;
@@ -587,32 +591,32 @@
    ACADEMY
 ========================================= */
 
-.academy-section {
+.onet-site .academy-section {
   background: #f7f8fa;
 }
 
-.academy-content {
+.onet-site .academy-content {
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
   gap: 90px;
   align-items: center;
 }
 
-.academy-content h2 {
+.onet-site .academy-content h2 {
   font-size: clamp(38px, 5vw, 58px);
   letter-spacing: -2.5px;
   line-height: 1.12;
   margin: 22px 0;
 }
 
-.academy-content > div:first-child > p {
+.onet-site .academy-content > div:first-child > p {
   color: var(--onet-muted);
   line-height: 1.8;
   font-size: 14px;
   margin-bottom: 30px;
 }
 
-.academy-options article {
+.onet-site .academy-options article {
   position: relative;
   background: white;
   border: 1px solid var(--onet-border);
@@ -620,26 +624,26 @@
   margin-bottom: 12px;
 }
 
-.academy-options article > span:first-child {
+.onet-site .academy-options article > span:first-child {
   color: var(--onet-blue);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1px;
 }
 
-.academy-options h3 {
+.onet-site .academy-options h3 {
   font-size: 19px;
   margin: 13px 0 8px;
 }
 
-.academy-options p {
+.onet-site .academy-options p {
   color: var(--onet-muted);
   font-size: 13px;
   line-height: 1.7;
   max-width: 420px;
 }
 
-.academy-arrow {
+.onet-site .academy-arrow {
   position: absolute;
   top: 25px;
   right: 25px;
@@ -650,18 +654,18 @@
    ABOUT
 ========================================= */
 
-.about-section {
+.onet-site .about-section {
   background: white;
 }
 
-.about-content {
+.onet-site .about-content {
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: 80px;
 }
 
-.about-content p {
+.onet-site .about-content p {
   color: var(--onet-muted);
   font-size: 16px;
   line-height: 2;
@@ -671,28 +675,28 @@
    CONTACT
 ========================================= */
 
-.contact-section {
+.onet-site .contact-section {
   background: #111827;
   color: white;
   padding: 110px 0;
 }
 
-.contact-content {
+.onet-site .contact-content {
   text-align: center;
 }
 
-.contact-content .section-label {
+.onet-site .contact-content .section-label {
   color: #8db3ff;
 }
 
-.contact-content h2 {
+.onet-site .contact-content h2 {
   font-size: clamp(43px, 7vw, 75px);
   line-height: 1.08;
   letter-spacing: -4px;
   margin: 25px 0;
 }
 
-.contact-content > p {
+.onet-site .contact-content > p {
   color: #c2c8d2;
   max-width: 530px;
   margin: 0 auto 30px;
@@ -700,16 +704,16 @@
   font-size: 15px;
 }
 
-.button-white {
+.onet-site .button-white {
   background: white;
   color: var(--onet-black);
 }
 
-.button-white:hover {
+.onet-site .button-white:hover {
   background: #dce8ff;
 }
 
-.contact-note {
+.onet-site .contact-note {
   display: block;
   margin-top: 20px;
   color: #aab3c1;
@@ -720,35 +724,35 @@
    FOOTER
 ========================================= */
 
-.onet-footer {
+.onet-site .onet-footer {
   background: #0b101b;
   color: white;
   padding: 55px 0 25px;
 }
 
-.footer-brand {
+.onet-site .footer-brand {
   color: white;
 }
 
-.footer-content > div:first-child > p {
+.onet-site .footer-content > div:first-child > p {
   color: #aab0bb;
   font-size: 13px;
   margin-top: 12px;
 }
 
-.footer-links {
+.onet-site .footer-links {
   display: flex;
   flex-wrap: wrap;
   gap: 25px;
   margin: 35px 0;
 }
 
-.footer-links button {
+.onet-site .footer-links button {
   color: #c1c5ce;
   padding: 0;
 }
 
-.footer-bottom {
+.onet-site .footer-bottom {
   border-top: 1px solid #303745;
   padding-top: 25px;
   display: flex;
@@ -763,24 +767,23 @@
 ========================================= */
 
 @media (max-width: 900px) {
-
-  .onet-nav-links {
+  .onet-site .onet-nav-links {
     gap: 15px;
   }
 
-  .onet-nav-links button {
+  .onet-site .onet-nav-links button {
     font-size: 12px;
   }
 
-  .solutions-grid {
-    grid-template-columns: repeat(2, 1fr);
+  .onet-site .solutions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .academy-content {
+  .onet-site .academy-content {
     gap: 45px;
   }
 
-  .section-heading {
+  .onet-site .section-heading {
     align-items: flex-start;
     flex-direction: column;
     gap: 20px;
@@ -788,26 +791,25 @@
 }
 
 @media (max-width: 650px) {
-
-  .section-container,
-  .onet-nav,
-  .hero-content {
+  .onet-site .section-container,
+  .onet-site .onet-nav,
+  .onet-site .hero-content {
     width: calc(100% - 36px);
   }
 
-  .onet-header {
+  .onet-site .onet-header {
     height: 70px;
   }
 
-  .onet-brand {
+  .onet-site .onet-brand {
     font-size: 22px;
   }
 
-  .onet-signin {
+  .onet-site .onet-signin {
     display: none;
   }
 
-  .mobile-menu-button {
+  .onet-site .mobile-menu-button {
     display: block;
     border: none;
     background: none;
@@ -815,7 +817,7 @@
     color: var(--onet-black);
   }
 
-  .onet-nav-links {
+  .onet-site .onet-nav-links {
     display: none;
     position: absolute;
     top: 69px;
@@ -830,128 +832,128 @@
     gap: 0;
   }
 
-  .onet-nav-links.open {
+  .onet-site .onet-nav-links.open {
     display: flex;
   }
 
-  .onet-nav-links button {
+  .onet-site .onet-nav-links button {
     text-align: left;
     padding: 15px 0;
     font-size: 15px;
     border-bottom: 1px solid var(--onet-border);
   }
 
-  .onet-nav-links .mobile-signin {
+  .onet-site .onet-nav-links .mobile-signin {
     display: block;
     color: var(--onet-blue);
     font-weight: 700;
   }
 
-  .onet-hero {
+  .onet-site .onet-hero {
     min-height: 570px;
   }
 
-  .hero-content {
+  .onet-site .hero-content {
     padding: 75px 0 45px;
   }
 
-  .hero-content h1 {
+  .onet-site .hero-content h1 {
     font-size: clamp(43px, 11vw, 58px);
     letter-spacing: -2.5px;
   }
 
-  .hero-description {
+  .onet-site .hero-description {
     font-size: 15px;
   }
 
-  .hero-bottom {
+  .onet-site .hero-bottom {
     margin-top: 75px;
     font-size: 8px;
     gap: 15px;
   }
 
-  .capabilities-content {
+  .onet-site .capabilities-content {
     justify-content: flex-start;
   }
 
-  .capabilities-content span {
+  .onet-site .capabilities-content span {
     font-size: 9px;
   }
 
-  .onet-section,
-  .projects-section,
-  .experience-section,
-  .academy-section {
+  .onet-site .onet-section,
+  .onet-site .projects-section,
+  .onet-site .experience-section,
+  .onet-site .academy-section {
     padding: 75px 0;
   }
 
-  .section-heading h2,
-  .about-content h2,
-  .academy-content h2 {
+  .onet-site .section-heading h2,
+  .onet-site .about-content h2,
+  .onet-site .academy-content h2 {
     font-size: 40px;
     letter-spacing: -1.7px;
   }
 
-  .solutions-grid {
+  .onet-site .solutions-grid {
     grid-template-columns: 1fr;
   }
 
-  .solution-card {
+  .onet-site .solution-card {
     min-height: auto;
     padding: 26px;
   }
 
-  .solution-top {
+  .onet-site .solution-top {
     margin-bottom: 25px;
   }
 
-  .projects-grid {
+  .onet-site .projects-grid {
     grid-template-columns: 1fr;
   }
 
-  .project-visual {
+  .onet-site .project-visual {
     min-height: 190px;
   }
 
-  .project-information p {
+  .onet-site .project-information p {
     min-height: auto;
   }
 
-  .experience-placeholder {
+  .onet-site .experience-placeholder {
     padding: 23px;
     align-items: flex-start;
     flex-wrap: wrap;
   }
 
-  .experience-arrow {
+  .onet-site .experience-arrow {
     margin-left: 0;
   }
 
-  .academy-content {
+  .onet-site .academy-content {
     grid-template-columns: 1fr;
     gap: 40px;
   }
 
-  .about-content {
+  .onet-site .about-content {
     grid-template-columns: 1fr;
     gap: 25px;
   }
 
-  .contact-section {
+  .onet-site .contact-section {
     padding: 80px 0;
   }
 
-  .contact-content h2 {
+  .onet-site .contact-content h2 {
     font-size: 48px;
     letter-spacing: -2px;
   }
 
-  .footer-bottom {
+  .onet-site .footer-bottom {
     flex-direction: column;
     line-height: 1.8;
   }
 
-  .footer-links {
+  .onet-site .footer-links {
     gap: 18px;
   }
 }
