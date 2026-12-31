@@ -572,8 +572,7 @@ export default function Landing({  goToLogin,
     </div>
 
     <p className="experience-note">
-      Professional experience and engagements.
-      More contributions will be added as the portfolio grows.
+      More V
     </p>
 
   </div>
