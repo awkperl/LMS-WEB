@@ -1,3 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+.onet-site {
+  font-family: 'Inter', sans-serif;
+}
+
+.onet-site h1,
+.onet-site h2,
+.onet-site h3,
+.onet-site h4 {
+  font-family: 'Inter', sans-serif;
+  letter-spacing: -0.045em;
+}
+
+.onet-site h1 {
+  font-weight: 800;
+}
+
+.onet-site h2 {
+  font-weight: 700;
+}
+
+.onet-site p {
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+
 
 /* =========================================
    ONET PUBLIC WEBSITE
