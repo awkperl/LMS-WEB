@@ -104,6 +104,7 @@ const projects = [
     number: "05",
     link: ""
   }
+  
 ];
 
 const capabilities = [
@@ -112,7 +113,30 @@ const capabilities = [
   "Computer Networking",
   "Database Design",
   "Mobile Engineering",
-  "Interactive Experiences"s
+  "Interactive Experiences"
+];
+/* =========================================
+   PROFESSIONAL EXPERIENCE
+   Add future employment here
+========================================= */
+
+const workExperience = [
+  {
+    id: "01",
+    company: "TrakAnalytica",
+    website: "https://trakanalytica.com",
+    position: "UI/UX Designer",
+    type: "Professional Experience",
+    period: "Current",
+    description:
+      "Contributing to the design of digital experiences with a focus on user interfaces, usability and creating intuitive interactions between people and technology.",
+    responsibilities: [
+      "UI/UX Design",
+      "User Experience",
+      "Interface Design",
+      "Digital Product Design"
+    ]
+  }
 ];
 
 export default function Landing({  goToLogin,
@@ -138,8 +162,7 @@ export default function Landing({  goToLogin,
         <div className="onet-nav">
 
           <a href="#home" className="onet-brand">
-            <span className="brand-symbol">N</span>
-            <span>ONET<span className="brand-dot">.</span></span>
+            <span className="brand-symbol">O</span>
           </a>
 
           <button
@@ -203,12 +226,11 @@ export default function Landing({  goToLogin,
         <div className="hero-content">
 
           <div className="eyebrow">
-            <span className="status-dot"></span>
             Empowering learning through technology and innovation.
           </div>
 
           <h1>
-            Engineering ideas.
+            Engineering ideas and 
             <br />
             <span>Building possibilities.</span>
           </h1>
@@ -407,58 +429,113 @@ export default function Landing({  goToLogin,
         </div>
       </section>
 
-      {/* EMPLOYMENT */}
-      <section className="experience-section" id="experience">
+      {/* PROFESSIONAL EXPERIENCE */}
+<section className="experience-section" id="experience">
 
-        <div className="section-container">
+  <div className="section-container">
 
-          <span className="section-label">
-            PROFESSIONAL JOURNEY
-          </span>
+    <span className="section-label">
+      PROFESSIONAL JOURNEY
+    </span>
 
-          <div className="section-heading">
+    <div className="section-heading">
 
-            <h2>
-              Experience.
-              <br />
-              Contribution.
-              <br />
-              Growth.
-            </h2>
+      <h2>
+        Experience.
+        <br />
+        Contribution.
+        <br />
+        Growth.
+      </h2>
 
-            <p>
-              A record of professional experience,
-              collaboration and contributions across
-              technology and software engineering.
-            </p>
+      <p>
+        Professional engagements, practical experience
+        and contributions to the design and development
+        of meaningful digital products.
+      </p>
 
-          </div>
+    </div>
 
-          <div className="experience-placeholder">
+    <div className="experience-list">
 
-            <div className="experience-icon">✦</div>
+      {workExperience.map((work) => (
 
-            <div>
-              <h3>Professional Experience</h3>
+        <article
+          className="experience-card"
+          key={work.id}
+        >
 
-              <p>
-                Company profiles, positions, employment
-                periods, technical responsibilities and
-                key contributions will be presented here.
-              </p>
+          <div className="experience-card-top">
+
+            <div className="experience-company-mark">
+              {work.company.charAt(0)}
             </div>
 
-            <span className="experience-arrow">↗</span>
+            <div className="experience-company-details">
+
+              <span className="experience-type">
+                {work.type}
+              </span>
+
+              <h3>{work.company}</h3>
+
+              <span className="experience-position">
+                {work.position}
+              </span>
+
+            </div>
+
+            <span className="experience-period">
+              {work.period}
+            </span>
 
           </div>
 
-          <p className="experience-note">
-            Employment history and professional achievements
-            will be populated with verified experience.
-          </p>
+          <div className="experience-description">
 
-        </div>
-      </section>
+            <p>{work.description}</p>
+
+            <div className="experience-skills">
+
+              {work.responsibilities.map((item) => (
+                <span key={item}>{item}</span>
+              ))}
+
+            </div>
+
+          </div>
+
+          <div className="experience-card-footer">
+
+            <span>
+              Professional Engagement
+            </span>
+
+            <a
+              href={work.website}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="experience-link"
+            >
+              Visit Company Website ↗
+            </a>
+
+          </div>
+
+        </article>
+
+      ))}
+
+    </div>
+
+    <p className="experience-note">
+      Professional experience and engagements.
+      More contributions will be added as the portfolio grows.
+    </p>
+
+  </div>
+
+</section>
 
       {/* ACADEMY */}
       <section className="academy-section" id="academy">
