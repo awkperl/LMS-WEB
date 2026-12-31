@@ -8,7 +8,7 @@ const solutions = [
     icon: "◈",
     title: "UI/UX & Product Design",
     description:
-      "Designing intuitive digital experiences through user research, wireframes, prototypes and responsive design systems.",
+      "Imagine a customer visiting your website and immediately knowing where to go, what to do and how to get what they need.",
     tags: ["UI/UX", "Prototyping", "Design Systems"]
   },
   {
@@ -16,7 +16,7 @@ const solutions = [
     icon: "⌘",
     title: "Software Engineering",
     description:
-      "Building scalable web applications, APIs, enterprise platforms and software products.",
+      "Imagine replacing scattered paperwork, repetitive tasks and disconnected processes with one system that brings everything together.",
     tags: ["Java", "React", "APIs"]
   },
   {
@@ -32,7 +32,7 @@ const solutions = [
     icon: "▣",
     title: "Mobile Applications",
     description:
-      "Developing practical Android and iOS experiences with mobile-first thinking and reliable architecture.",
+      "Imagine carrying a useful solution in your pocket, ready whenever you need it. No complicated process. Just open the app and get things done.",
     tags: ["Android", "Java", "Mobile UX"]
   },
   {
@@ -40,7 +40,7 @@ const solutions = [
     icon: "△",
     title: "Game Development",
     description:
-      "Creating interactive experiences, gameplay systems and immersive digital environments.",
+      "Imagine stepping into a world where you don't just watch what happens; you interact, explore, make decisions and become part of the experience.",
     tags: ["Unity", "Game Design", "WebGL"]
   },
   {
@@ -48,7 +48,7 @@ const solutions = [
     icon: "▤",
     title: "Digital Learning",
     description:
-      "Creating educational platforms, technical learning materials, ebooks and practical tutoring experiences.",
+      "Imagine struggling with a technical concept today, then confidently applying it to build something tomorrow.",
     tags: ["LMS", "Ebooks", "Tutoring"]
   }
 ];
@@ -68,7 +68,7 @@ const projects = [
     name: "Talk To Football",
     category: "Android Application",
     description:
-      "A local football arena management solution focused on bookings, payment recording and faster attendance verification.",
+      "An arena where fans can book, receive access codes and enter without the delays of manual ticket checking.",
     technologies: ["Java", "Android", "SQLite"],
     status: "Pilot MVP",
     number: "02",
@@ -78,7 +78,7 @@ const projects = [
     name: "InterviewGuider",
     category: "Android Application",
     description:
-      "An Android application providing structured interview guidance and professional document-building capabilities.",
+      "Preparing for your next career opportunity with useful interview guidance and tools for building your professional documents.",
     technologies: ["Java", "Android"],
     status: "Live V1",
     number: "03",
@@ -98,7 +98,7 @@ const projects = [
     name: "FireSafe",
     category: "Interactive Technology",
     description:
-      "A Unity-based interactive safety simulation prototype.",
+      "Explore a game-based approach to interactive safety experiences.",
     technologies: ["Unity", "C#"],
     status: "Prototype",
     number: "05",
@@ -108,11 +108,11 @@ const projects = [
 
 const capabilities = [
   "Software Architecture",
-  "Frontend Engineering",
-  "Backend Development",
+  "AI/Machine Learning",
+  "Computer Networking",
   "Database Design",
   "Mobile Engineering",
-  "Interactive Experiences"
+  "Interactive Experiences"s
 ];
 
 export default function Landing({  goToLogin,
@@ -214,10 +214,8 @@ export default function Landing({  goToLogin,
           </h1>
 
           <p className="hero-description">
-            We design and engineer digital solutions that
-            solve real-world problems. From software systems
-            and mobile applications to interactive experiences
-            and digital learning.
+            Think of an instance using an application that makes everyday work easier
+            or learning a skill that gives you the confidence to build something of your own.
           </p>
 
           <div className="hero-actions">
@@ -264,7 +262,7 @@ export default function Landing({  goToLogin,
 
             <div>
               <span className="section-label">
-                WHAT WE DO
+                Explore our solutions
               </span>
 
               <h2>
@@ -327,19 +325,19 @@ export default function Landing({  goToLogin,
 
             <div>
               <span className="section-label">
-                SELECTED WORK
+                See what we've built
               </span>
 
               <h2>
-                Ideas turned
+              Every solution starts with a problem
                 <br />
-                into real products.
+                worth solving.
               </h2>
             </div>
 
             <p>
-              A selection of software products, engineering
-              experiments and interactive solutions.
+              Explore the systems, applications and interactive experiences we're building
+              and see how ideas move from concept to working solutions.
             </p>
 
           </div>
