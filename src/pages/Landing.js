@@ -139,6 +139,48 @@ const workExperience = [
   }
 ];
 
+/* =========================================
+   ACADEMY RESOURCES
+   Add future learning resources here
+========================================= */
+
+const academyResources = [
+  {
+    id: "01",
+    category: "DIGITAL LIBRARY",
+    title: "The Mystery of Flying Objects",
+    description:
+      "An illustrated educational adventure built around discovery, creative thinking and learning activities. Explore the mystery through an engaging book experience.",
+    author: "Geoffrey Nyakeri",
+    action: "external",
+    actionLabel: "Explore Publication",
+    link: "https://trakanalytica.com/publications/the-mystery-of-flying-objects"
+  },
+  {
+    id: "02",
+    category: "TECHNICAL TUTORING",
+    title: "Practical Technical Learning",
+    description:
+      "Learn through video-based technical guidance. Explore practical explanations and develop your understanding of technology through accessible learning content.",
+    author: "YouTube Learning Resource",
+    action: "external",
+    actionLabel: "Watch Tutorial",
+    link: "https://www.youtube.com/watch?v=ujyeiQiT2wI"
+  },
+  {
+    id: "03",
+    category: "ONLINE LEARNING",
+    title: "ONET Learning Platform",
+    description:
+      "Access structured learning experiences, educational resources and technical learning opportunities through our online learning environment.",
+    author: "ONET Academy",
+    action: "login",
+    actionLabel: "Access Learning Platform",
+    link: ""
+  }
+];
+
+
 export default function Landing({  goToLogin,
   goToProjects,
   goToWork,
@@ -571,35 +613,53 @@ export default function Landing({  goToLogin,
 
             <div className="academy-options">
 
-              <article>
-                <span>01 / LIBRARY</span>
-                <h3>Digital Library</h3>
-                <p>
-                  Ebooks, programming guides and
-                  downloadable technical resources.
-                </p>
-                <span className="academy-arrow">↗</span>
-              </article>
+<div className="academy-options">
 
-              <article>
-                <span>02 / TRAINING</span>
-                <h3>Technical Tutoring</h3>
-                <p>
-                  Practical guidance in programming,
-                  databases and software engineering.
-                </p>
-                <span className="academy-arrow">↗</span>
-              </article>
+  {academyResources.map((resource) => (
 
-              <article>
-                <span>03 / LEARNING</span>
-                <h3>Online Learning</h3>
-                <p>
-                  Structured learning experiences,
-                  exercises and educational programmes.
-                </p>
-                <span className="academy-arrow">↗</span>
-              </article>
+    <article key={resource.id}>
+
+      <span>
+        {resource.id} / {resource.category}
+      </span>
+
+      <h3>{resource.title}</h3>
+
+      <p>{resource.description}</p>
+
+      <div className="academy-resource-meta">
+        {resource.author}
+      </div>
+
+      {resource.action === "external" ? (
+
+        <a
+          href={resource.link}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="academy-resource-action"
+        >
+          {resource.actionLabel} ↗
+        </a>
+
+      ) : (
+
+        <button
+          type="button"
+          className="academy-resource-action"
+          onClick={goToLogin}
+        >
+          {resource.actionLabel} →
+        </button>
+
+      )}
+
+    </article>
+
+  ))}
+
+</div>
+
 
             </div>
 

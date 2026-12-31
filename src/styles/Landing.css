@@ -769,6 +769,47 @@
 }
 
 /* =========================================
+   ACADEMY RESOURCE CARDS
+========================================= */
+
+.onet-site .academy-options article {
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.onet-site .academy-options article:hover {
+  border-color: #b9c9e8;
+  transform: translateY(-3px);
+}
+
+.onet-site .academy-resource-meta {
+  color: #92959c;
+  font-size: 11px;
+  margin: 15px 0;
+}
+
+.onet-site .academy-resource-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  margin-top: 8px;
+  border: none;
+  background: transparent;
+  color: var(--onet-blue);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: gap 0.2s, color 0.2s;
+}
+
+.onet-site .academy-resource-action:hover {
+  gap: 13px;
+  color: var(--onet-black);
+}
+
+/* =========================================
    ABOUT
 ========================================= */
 
