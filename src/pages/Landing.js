@@ -204,7 +204,8 @@ export default function Landing({  goToLogin,
         <div className="onet-nav">
 
           <a href="#home" className="onet-brand">
-            <span className="brand-symbol">O</span>
+            <span className="brand-symbol">N</span>
+                   ONET
           </a>
 
           <button
